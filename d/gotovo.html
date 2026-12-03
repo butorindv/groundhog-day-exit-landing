@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>План на 30 дней — скачать</title>
+  <style>
+    :root {
+      --bg: #faf8f6;
+      --surface: #ffffff;
+      --accent-dark: #a67f7a;
+      --text: #2d2d2d;
+      --text-muted: #5c5c5c;
+      --border: #e8e2de;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 17px;
+      line-height: 1.55;
+      color: var(--text);
+      background: var(--bg);
+    }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 1.25rem 1.25rem 2.5rem; }
+    h1 { font-size: clamp(1.5rem, 5vw, 1.85rem); line-height: 1.25; font-weight: 600; margin: 0 0 1rem; }
+    p { margin: 0 0 1rem; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem 1.25rem;
+    }
+    .btn-pay {
+      display: block;
+      width: 100%;
+      text-align: center;
+      text-decoration: none;
+      font-size: 1.05rem;
+      font-weight: 600;
+      padding: 0.95rem 1.25rem;
+      border-radius: 10px;
+      background: var(--accent-dark);
+      color: #fff;
+    }
+    .btn-pay:hover, .btn-pay:focus { background: #8f6a66; }
+    .note { font-size: 0.9rem; color: var(--text-muted); margin-top: 1rem; }
+    a { color: var(--accent-dark); }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <article class="card">
+      <h1>Оплата прошла</h1>
+      <p>Скачайте план «Выход из дня сурка» на 30 дней. Файл откроется как PDF.</p>
+      <a class="btn-pay" href="plan-30.pdf" download>Скачать PDF</a>
+      <p class="note">Если загрузка не началась, напишите на <a href="mailto:prostyeresenia319@gmail.com">prostyeresenia319@gmail.com</a> — пришлём файл ещё раз.</p>
+    </article>
+  </main>
+</body>
+</html>
