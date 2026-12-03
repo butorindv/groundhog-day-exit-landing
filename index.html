@@ -83,6 +83,12 @@
 
     .btn-soft:hover, .btn-soft:focus { background: var(--accent-dark); color: #fff; }
     .btn-note { font-size: 0.85rem; color: var(--text-muted); text-align: center; margin-top: 0.65rem; }
+    .pay-qr {
+      display: block;
+      width: min(220px, 70%);
+      height: auto;
+      margin: 1.25rem auto 0;
+    }
     section { margin-bottom: 0.5rem; }
 
     .card {
@@ -280,6 +286,8 @@
         </p>
         <a class="btn-pay" href="https://auth.robokassa.ru/merchant/Invoice/BfzHGAHLgEK-Qe-01gQ9BA">Оплатить 490 ₽</a>
         <p class="btn-note">После оплаты откроется страница со скачиванием PDF. Чек придёт на почту отдельно.</p>
+        <img class="pay-qr" src="pay-qr.png" width="220" height="220" alt="QR-код для оплаты 490 ₽">
+        <p class="btn-note">Или отсканируйте код камерой телефона</p>
       </div>
     </section>
 
